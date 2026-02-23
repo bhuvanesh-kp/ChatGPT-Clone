@@ -14,6 +14,11 @@ This project demonstrates how to build a modern conversational UI using React an
 - A frontend practice project for React + MUI
 
 ---
+## Application preview
+
+![Alt text](./public/image1.png)
+![Alt text](./public/image2.png)
+![Alt text](./public/image3.png)
 
 ## Features
 
