@@ -1,0 +1,114 @@
+#root {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* App layout - Material UI style */
+.app-root {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  background-color: #f5f5f5;
+}
+
+.app-sidebar {
+  flex: 0 0 280px;
+  width: 280px;
+  min-width: 0;
+  border-right: 1px solid rgba(0, 0, 0, 0.12);
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: width 0.2s ease, min-width 0.2s ease;
+}
+
+.app-root.app-sidebar-collapsed .app-sidebar {
+  width: 0;
+  min-width: 0;
+  flex: 0 0 0;
+  overflow: hidden;
+  border-right-width: 0;
+}
+
+.app-sidebar-paper {
+  height: 100%;
+  border-radius: 0;
+  overflow: auto;
+  background-color: #ffffff;
+}
+
+.app-main {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.app-main-paper {
+  height: 100%;
+  border-radius: 0;
+  overflow: hidden;
+  background-color: #f5f5f5;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-columns {
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+
+.app-columns .column-left {
+  flex: 0 0 20%;
+  width: 20%;
+  min-width: 0;
+}
+
+.app-columns .column-right {
+  flex: 0 0 80%;
+  width: 80%;
+  min-width: 0;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
